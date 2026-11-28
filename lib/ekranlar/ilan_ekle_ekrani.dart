@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../enumlar/kategori.dart';
 import '../enumlar/urun_durumu.dart';
@@ -17,10 +17,10 @@ class IlanEkleEkrani extends StatefulWidget {
 }
 
 class _IlanEkleEkraniState extends State<IlanEkleEkrani> {
-  var _formAnahtari = GlobalKey<FormState>();
-  var _urunAdiKontrol = TextEditingController();
-  var _aciklamaKontrol = TextEditingController();
-  var _takasTercihiKontrol = TextEditingController();
+  final _formAnahtari = GlobalKey<FormState>();
+  final _urunAdiKontrol = TextEditingController();
+  final _aciklamaKontrol = TextEditingController();
+  final _takasTercihiKontrol = TextEditingController();
   Kategori? _seciliKategori;   // dropdown'dan seçilen kategori
   UrunDurumu? _seciliDurum;    // dropdown'dan seçilen durum
   bool _yukleniyor = false;

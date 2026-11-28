@@ -4,7 +4,7 @@ import '../modeller/ilan_modeli.dart';
 // ilan CRUD işlemlerini yapan servis
 // UI'dan direkt firebase'i çağırmak yerine buraya topladık
 class IlanServisi {
-  var _db = FirebaseFirestore.instance;
+  final _db = FirebaseFirestore.instance;
 
   // aktif tüm ilanları getiriyor, en yeni önce geliyor
   Future<List<Ilan>> tumIlanlariGetir() async {

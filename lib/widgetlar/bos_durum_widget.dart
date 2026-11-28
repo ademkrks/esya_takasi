@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../sabitler/renkler.dart';
 
 // liste boş olduğunda gösterilen widget

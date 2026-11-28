@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'dart:ui';
 
 // bütün renkleri burada topladık, dağınık olmasın diye
 // normalde her yere Color(0xFF...) yazmak çok saçma, bu daha mantıklı

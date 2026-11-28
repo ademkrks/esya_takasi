@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import '../modeller/kullanici_modeli.dart';
 import '../servisler/kimlik_servisi.dart';
 
@@ -6,7 +6,7 @@ import '../servisler/kimlik_servisi.dart';
 // servis ile ekranlar arasında köprü görevi görüyor
 // ChangeNotifier sayesinde state değişince ekranlar otomatik günceleniyor
 class KimlikSaglayici extends ChangeNotifier {
-  var _servis = KimlikServisi();  // asıl işi yapan servis
+  final _servis = KimlikServisi();  // asıl işi yapan servis
   Kullanici? _aktifKullanici;    // giriş yapmış kullanıcı, null ise kimse giriş yapmamış
 
   KimlikSaglayici() {

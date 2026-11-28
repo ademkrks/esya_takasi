@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 // tarihi formatlı göstermek için intl paketi kullanıyoruz
 import 'package:intl/intl.dart';
 import '../modeller/teklif_modeli.dart';

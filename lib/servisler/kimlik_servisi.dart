@@ -6,9 +6,9 @@ import '../modeller/kullanici_modeli.dart';
 // firebase authentication ve firestore ile konuşuyor
 class KimlikServisi {
   // firebase auth instance'ı, singleton olduğu için her seferinde yeni oluşturmuyor
-  var _auth = FirebaseAuth.instance;
+  final _auth = FirebaseAuth.instance;
   // firestore instance'ı
-  var _db = FirebaseFirestore.instance;
+  final _db = FirebaseFirestore.instance;
 
   // giriş yapmış kullanıcının id'sini döndürüyor, yoksa null
   String? get aktifKullaniciId => _auth.currentUser?.uid;

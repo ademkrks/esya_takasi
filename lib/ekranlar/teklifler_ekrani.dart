@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../saglayicilar/kimlik_saglayici.dart';
 import '../saglayicilar/teklif_saglayici.dart';
@@ -170,7 +170,8 @@ class _TekliflerEkraniState extends State<TekliflerEkrani> with SingleTickerProv
                                     onKabul: () async {
                                       await context.read<TeklifSaglayici>().teklifDurumunuGuncelle(teklif, TeklifDurumu.kabulEdildi);
                                       // ilanları da güncelliyoruz, kabul edilen ilanlar pasife geçiyor
-                                      context.read<IlanSaglayici>().ilanlariyukle();
+                                      ilanSaglayici.ilanlariyukle();
+                                      if (!context.mounted) return;
                                       ScaffoldMessenger.of(context).showSnackBar(
                                         const SnackBar(content: Text('Teklif kabul edildi.'), backgroundColor: Renkler.basariRenk),
                                       );
