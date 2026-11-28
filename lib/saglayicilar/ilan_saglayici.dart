@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import '../modeller/ilan_modeli.dart';
 import '../servisler/ilan_servisi.dart';
 

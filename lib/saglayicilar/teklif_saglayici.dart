@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
 import '../enumlar/teklif_durumu.dart';
 import '../modeller/teklif_modeli.dart';
 import '../servisler/teklif_servisi.dart';

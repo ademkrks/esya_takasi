@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 // alt navigasyon barında gosterilecek ekranlari import ediyoruz
 import '../ekranlar/ana_sayfa_ekrani.dart';
 import '../ekranlar/ilan_ekle_ekrani.dart';

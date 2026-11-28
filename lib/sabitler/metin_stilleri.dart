@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/painting.dart';
 import 'renkler.dart';
 
 // yazı stillerini buraya topladık, her yerde aynı stili kullanmak için
@@ -57,7 +57,7 @@ class MetinStilleri {
   static const TextStyle buton = TextStyle(
     fontSize: 15,
     fontWeight: FontWeight.w600,
-    color: Colors.white,
+    color: Color(0xFFFFFFFF),
     letterSpacing: 0.2,
   );
 
