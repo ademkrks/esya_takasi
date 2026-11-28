@@ -5,7 +5,7 @@ import '../servisler/ilan_servisi.dart';
 // ilan state'ini yöneten saglayici
 // tüm ilanları bellekte tutuyor ve ekranlarla paylaşıyor
 class IlanSaglayici extends ChangeNotifier {
-  IlanServisi _servis = IlanServisi();  // servis bağımlılığı
+  final IlanServisi _servis = IlanServisi();  // servis bağımlılığı
   List<Ilan> _ilanlar = [];            // bellekteki ilan listesi
 
   // getter, dışarıdan okuma için

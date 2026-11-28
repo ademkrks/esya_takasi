@@ -7,8 +7,8 @@ import '../servisler/ilan_servisi.dart';
 // teklif işlemlerini yöneten saglayici
 // teklif gönderme, listeleme ve durum güncelleme burada
 class TeklifSaglayici extends ChangeNotifier {
-  TeklifServisi _servis = TeklifServisi();
-  var _ilanServis = IlanServisi();  // ilanları pasife almak için lazım
+  final TeklifServisi _servis = TeklifServisi();
+  final _ilanServis = IlanServisi();  // ilanları pasife almak için lazım
 
   // bu kullanıcıya gelen teklifleri döndürüyor
   Future<List<Teklif>> gelenTeklifler(String kullaniciId) async {

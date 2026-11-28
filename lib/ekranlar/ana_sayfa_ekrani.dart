@@ -20,7 +20,7 @@ class AnaSayfaEkrani extends StatefulWidget {
 
 class _AnaSayfaEkraniState extends State<AnaSayfaEkrani> {
   // arama kutusunu kontrol etmek için
-  var _aramaDenetleyici = TextEditingController();
+  final _aramaDenetleyici = TextEditingController();
   // seçili kategori, null ise hepsi gösteriliyor
   Kategori? _seciliKategori;
   // arama metni

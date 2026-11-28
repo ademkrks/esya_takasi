@@ -5,7 +5,7 @@ import '../modeller/teklif_modeli.dart';
 // teklif işlemlerini yapan servis
 // gönderme, listeleme ve güncelleme burada
 class TeklifServisi {
-  var _db = FirebaseFirestore.instance;
+  final _db = FirebaseFirestore.instance;
 
   // bu kullanıcıya gelen teklifleri getiriyor
   // aliciKullaniciId ile filtreliyoruz
